@@ -1,0 +1,16 @@
+C:\Users\usuario\Desktop\prueba-migra\prueba-migra\bin\Debug\net8.0-windows\prueba-migra.exe
+C:\Users\usuario\Desktop\prueba-migra\prueba-migra\bin\Debug\net8.0-windows\prueba-migra.deps.json
+C:\Users\usuario\Desktop\prueba-migra\prueba-migra\bin\Debug\net8.0-windows\prueba-migra.runtimeconfig.json
+C:\Users\usuario\Desktop\prueba-migra\prueba-migra\bin\Debug\net8.0-windows\prueba-migra.dll
+C:\Users\usuario\Desktop\prueba-migra\prueba-migra\bin\Debug\net8.0-windows\prueba-migra.pdb
+C:\Users\usuario\Desktop\prueba-migra\prueba-migra\obj\Debug\net8.0-windows\prueba_migra.Form1.resources
+C:\Users\usuario\Desktop\prueba-migra\prueba-migra\obj\Debug\net8.0-windows\prueba-migra.vbproj.GenerateResource.cache
+C:\Users\usuario\Desktop\prueba-migra\prueba-migra\obj\Debug\net8.0-windows\prueba-migra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Desktop\prueba-migra\prueba-migra\obj\Debug\net8.0-windows\prueba-migra.AssemblyInfoInputs.cache
+C:\Users\usuario\Desktop\prueba-migra\prueba-migra\obj\Debug\net8.0-windows\prueba-migra.AssemblyInfo.vb
+C:\Users\usuario\Desktop\prueba-migra\prueba-migra\obj\Debug\net8.0-windows\prueba-migra.vbproj.CoreCompileInputs.cache
+C:\Users\usuario\Desktop\prueba-migra\prueba-migra\obj\Debug\net8.0-windows\prueba-migra.dll
+C:\Users\usuario\Desktop\prueba-migra\prueba-migra\obj\Debug\net8.0-windows\refint\prueba-migra.dll
+C:\Users\usuario\Desktop\prueba-migra\prueba-migra\obj\Debug\net8.0-windows\prueba-migra.pdb
+C:\Users\usuario\Desktop\prueba-migra\prueba-migra\obj\Debug\net8.0-windows\prueba-migra.genruntimeconfig.cache
+C:\Users\usuario\Desktop\prueba-migra\prueba-migra\obj\Debug\net8.0-windows\ref\prueba-migra.dll
